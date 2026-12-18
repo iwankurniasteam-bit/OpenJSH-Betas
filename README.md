@@ -1,12 +1,14 @@
 # OpenJSH v0.2.1
 
+README for 0.2.1
+
 # Added:
 
 - **`ultrafetch`:** shows your CPU, RAM, disk usage and remaining storage, and GPU next to a Windows XP flag, whatever OS you're on
 
 ## Requirements
 
-- **Java 14 or newer** (JDK needed to compile)
+- **Java 17** (JDK needed to compile)
 - A terminal with ANSI color support (Windows Terminal, PowerShell on Windows 10+, or any modern Linux/macOS terminal)
 
 Optional, for Ultrafetch GPU detection:
