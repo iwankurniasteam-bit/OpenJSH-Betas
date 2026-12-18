@@ -19,13 +19,14 @@ Optional, for Ultrafetch GPU detection:
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/OpenJSH-Betas.git
+git clone https://github.com/iwankurniasteam-bit/OpenJSH-Betas
 cd OpenJSH-Betas
-
-javac Main.java
-java Main
 ```
+You would need to compile OpenJSH from source as we don't include the executable jarfile, Compile by executing this command when you are in the folder where the .java file resides
 
+```
+jar cfe OpenJSH.jar Main *.class
+```
 You should see the welcome message, the Ultrafetch banner, and a prompt:
 
 ```
