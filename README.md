@@ -1,24 +1,7 @@
-# OpenJSH-Betas
-A collection of OpenJSH Betas
+# OpenJSH v0.2.1
 
+# Added:
 
-**README for v0.2.1**
-# OpenJSH-Betas
-
-**OpenJSH** is a small, hackable shell written in a single Java file. It has a few built-in commands, runs external programs, can fix your last mistyped command, and ships with **Ultrafetch**, a system info display with a Windows XP logo.
-
-> ⚠️ **Beta software.** Expect rough edges, missing features, and breaking changes between builds. Please don't use it as your daily driver (yet).
-
-This repo holds the beta builds. Bug reports and feedback are very welcome.
-
----
-
-## Features
-
-- **Built-in commands:** `cd`, `ls`, `pwd`, `exit`
-- **External commands:** anything else is run as a normal program in your current directory
-- **Quoted arguments:** `echo "hello world"` is passed as one argument
-- **`fuck`:** re-runs your last failed command with a suggested fix
 - **`ultrafetch`:** shows your CPU, RAM, disk usage and remaining storage, and GPU next to a Windows XP flag, whatever OS you're on
 
 ## Requirements
