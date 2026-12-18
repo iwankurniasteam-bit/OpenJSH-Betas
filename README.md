@@ -1,7 +1,4 @@
-# OpenJSH v0.2.1
-
-README for 0.2.1
-
+Changelog date: December 18 2026
 # Added:
 
 - **`ultrafetch`:** shows your CPU, RAM, disk usage and remaining storage, and GPU next to a Windows XP flag, whatever OS you're on
