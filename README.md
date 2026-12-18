@@ -1,4 +1,4 @@
-Changelog date: December 18 2026
+Changelog date: December 18 2026. This changelog is for v0.2.1 Beta
 # Added:
 
 - **`ultrafetch`:** shows your CPU, RAM, disk usage and remaining storage, and GPU next to a Windows XP flag, whatever OS you're on
